@@ -2,6 +2,9 @@ import "@typespec/http";
 import "@typespec/openapi3";
 
 import "../../common.tsp";
+import "../../models/courses.tsp";
+import "../../models/guide.tsp";
+import "../../models/symbol.tsp";
 
 import "../../examples/common/courses.tsp";
 
